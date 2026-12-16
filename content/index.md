@@ -15,7 +15,9 @@ A public archive of everything Frank Arrigo wrote across the web from 2003 to 20
 - [[posts/msdn/index|MSDN Blog]] — 1,709 posts (Dec 2003 → Sep 2013)
 - [[posts/radio-userland/index|Radio UserLand]] — 1,421 posts (May 2003 → Jan 2008)
 - [[posts/blogspot/index|Blogspot]] — 117 posts (Jun 2003 → Nov 2008)
-- [[posts/linkedin/index|LinkedIn Articles]] — 18 articles (2017 → 2022)
+- [[posts/twitter/index|Twitter / X]] — 60,689 tweets (Dec 2006 → Dec 2026)
+- [[posts/linkedin/overview|LinkedIn]] — 7,818 connections · 11,274 posts (2010 → 2026)
+- [[posts/linkedin/index|LinkedIn Articles]] — 18 long-form articles (2017 → 2022)
 - [[posts/frankarr-com/index|frankarr.com]] — 744 posts (2011 → 2026)
 
 ## Browse by Era
@@ -33,8 +35,8 @@ A public archive of everything Frank Arrigo wrote across the web from 2003 to 20
 | MSDN blog | 1,709 | 2003–2013 |
 | Radio UserLand | 1,421 | 2003–2008 |
 | Blogspot | 117 | 2003–2008 |
-| Tweets | 45,867 | 2006–2026 |
-| LinkedIn posts | 10,587 | 2010–2026 |
+| Tweets | 60,689 | 2006–2026 |
+| LinkedIn posts | 11,274 | 2010–2026 |
 | LinkedIn articles | 18 | 2017–2022 |
 | frankarr.com | 744 | 2011–2026 |
 | **Total** | **~67,400** | **2003–2026** |
