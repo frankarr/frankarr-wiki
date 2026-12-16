@@ -52,6 +52,8 @@ Full export downloaded December 16, 2026. Stored at `D:\twitter-20261216` (DellB
 
 `#melble` (1,442) · `#lastfm` (700) · `#tapmusic` (418) · `#melbourne` (316) · `#eurovision` (294) · `#fitstats_au` (272) · `#gosaints` (264) · `#getglue` (264) · `#telstralabs` (261) · `#awssummit` (253) · `#gurrowa` (249) · `#reinvent` (231)
 
+> **#gurrowa** was the name of the Telstra lab location in Melbourne.
+
 ## Top Mentions
 
 `@stkildafc` (1,633) · `@abcnews` (1,139) · `@awscloud` (1,069) · `@theage` (737) · `@nuzzel` (713) · `@pokemongoapp` (704) · `@aws_partners` (611) · `@murudau` (479) · `@guy_franklin` (408)
