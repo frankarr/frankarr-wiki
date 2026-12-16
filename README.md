@@ -22,13 +22,52 @@ Each platform was scraped, cleaned, and converted to Markdown with consistent fr
 
 | Platform | Posts | Span | Where found |
 |----------|------:|------|-------------|
-| [MSDN Blog](https://learn.microsoft.com/en-us/archive/blogs/frankarr/) | 1,709 | 2003–2013 | Microsoft Learn archive (`learn.microsoft.com/en-us/archive/blogs/frankarr/`) |
-| [Radio UserLand](http://radio-weblogs.com/0124955/) | 1,421 | 2003–2008 | radio-weblogs.com — original blog host, still live |
+| [MSDN Blog](https://learn.microsoft.com/en-us/archive/blogs/frankarr/) | 1,709 | 2003–2013 | Microsoft Learn archive |
+| [Radio UserLand](http://radio-weblogs.com/0124955/) | 1,421 | 2003–2008 | radio-weblogs.com — original host, still live |
 | [Blogspot](https://frankarr.blogspot.com) | 117 | 2003–2008 | frankarr.blogspot.com |
-| [frankarr.com](https://frankarr.com) | 744 | 2011–2026 | frankarr.com WordPress export |
-| [LinkedIn Articles](https://www.linkedin.com/in/frankarr/) | 18 | 2017–2022 | LinkedIn Pulse (`linkedin.com/pulse/`) |
+| [frankarr.com](https://frankarr.com) | 744 | 2011–2026 | WordPress export |
+| [LinkedIn Articles](https://www.linkedin.com/in/frankarr/) | 18 | 2017–2022 | LinkedIn Pulse |
 
 Posts are organised under `content/posts/<platform>/` with one `.md` file per post.
+
+---
+
+## Social Archives
+
+In addition to blog posts, the wiki documents Frank's social media footprint.
+
+### Twitter / X — @frankarr
+
+- **60,689 tweets** spanning December 2006 to December 2026 (20 years)
+- Full archive exported December 2026, stored locally
+- Year-by-year breakdown at [wiki.frankarr.com/posts/twitter](https://wiki.frankarr.com/posts/twitter/)
+- Peak year: 2016 (7,371 tweets)
+- Top mention: @stkildafc (1,633 times)
+- Top hashtag: #melble (1,442 uses)
+- See also: [Twenty Years on X — What 60,000 Tweets Actually Look Like](https://frankarr.com/2026/09/28/twenty-years-on-x-formerly-twitter-what-35000-tweets-actually-look-like/)
+
+### LinkedIn — Frank Arrigo
+
+- **7,818 connections** built over 20+ years
+- **11,274 posts** published on the platform
+- **18 long-form articles** via LinkedIn Pulse (included in posts above)
+- Full 20-position career timeline from Aspect Computing (1984) to SmallBizAI.au (2026)
+- Overview at [wiki.frankarr.com/posts/linkedin/overview](https://wiki.frankarr.com/posts/linkedin/overview/)
+- Full export downloaded December 2026
+
+---
+
+## Browse by Era
+
+Posts are tagged by career era. Each era page includes a full role breakdown sourced from LinkedIn.
+
+| Era | Years | Roles | Context |
+|-----|-------|-------|---------|
+| [Aspect Computing](https://wiki.frankarr.com/era/aspect) | 1984–1991 | Analyst Programmer | Pre-internet. Mainframes, minis, PCs. |
+| [Microsoft](https://wiki.frankarr.com/era/microsoft) | 1991–2014 | 8 roles across AU, Redmond, APAC | 23 years. .NET, TechEd, evangelism, ninemsn. |
+| [Telstra](https://wiki.frankarr.com/era/telstra) | 2014–2018 | API Evangelist + CTOi + muru-D mentor | APIs, startups, developer relations. |
+| [Amazon Web Services](https://wiki.frankarr.com/era/aws) | 2018–2024 | 4 SA leadership roles | ANZ + APJ Solutions Architecture. |
+| [Now](https://wiki.frankarr.com/era/now) | 2024– | Founder, SmallBizAI.au | Career break. London. Building in public. |
 
 ---
 
@@ -36,41 +75,42 @@ Posts are organised under `content/posts/<platform>/` with one `.md` file per po
 
 ### Stack
 
-- **[Quartz v5](https://quartz.jzhao.xyz)** — static site generator for digital gardens and wikis. Handles Markdown → HTML, full-text search, graph view, backlinks, and tag pages.
-- **[Cloudflare Pages](https://pages.cloudflare.com)** — hosting and deployment. Auto-deploys on push to `main`.
+- **[Quartz v5](https://quartz.jzhao.xyz)** — static site generator. Handles Markdown → HTML, full-text search, graph view, backlinks, and tag pages.
+- **[Cloudflare Pages](https://pages.cloudflare.com)** — hosting. Auto-deploys on push to `main`.
 - **Python 3** — all scraping, cleaning, and frontmatter generation.
-- **GitHub Actions** — CI/CD pipeline (`ci.yaml` + `deploy-v5.yaml`).
+- **GitHub Actions** — CI/CD pipeline (`ci.yaml`).
 
 ### How Each Source Was Processed
 
-**MSDN Blog**
-Scraped from the Microsoft Learn archive at `learn.microsoft.com/en-us/archive/blogs/frankarr/`. The archive preserves post URLs in their original form (`/frankarr/<slug>`). Frontmatter `source_url` links back to the live archive page.
+**MSDN Blog** — Scraped from the Microsoft Learn archive. Frontmatter `source_url` links back to the live archive page.
 
-**Radio UserLand**
-Fetched from `radio-weblogs.com/0124955/` — the original Radio UserLand host, which still serves Frank's posts at their original URLs. Posts include original tags (Technorati-era categories).
+**Radio UserLand** — Fetched from `radio-weblogs.com/0124955/` — the original host, still live. Posts include original Technorati-era tags.
 
-**Blogspot**
-Scraped from `frankarr.blogspot.com`. Some posts had encoding issues (UTF-8 bytes stored as Latin-1) and missing or malformed dates — both fixed in the cleaning pass.
+**Blogspot** — Scraped from `frankarr.blogspot.com`. Encoding issues and malformed dates fixed in the cleaning pass.
 
-**frankarr.com**
-Exported from the WordPress installation via WP export XML, then converted to Markdown. Post URLs preserved as `source_url`.
+**frankarr.com** — Exported from WordPress, converted to Markdown. Post URLs preserved as `source_url`.
 
-**LinkedIn Articles**
-Scraped from LinkedIn Pulse (`linkedin.com/pulse/`). LinkedIn does not expose article content via API; articles were fetched from their public Pulse URLs.
+**LinkedIn Articles** — Scraped from LinkedIn Pulse public URLs. LinkedIn does not expose article content via API.
+
+**Twitter / X** — Full archive exported from X in December 2026. Parsed with a custom Python script: 60,689 tweets from `tweets.js` (part 0: 52,289) and `tweets-part1.js` (part 1: 8,400).
+
+**LinkedIn export** — Full data export downloaded December 2026 (`Complete_LinkedInDataExport_12-16-2026.zip`). Includes connections, posts, positions, recommendations.
 
 ### Cleaning (`scripts/fix_formatting.py`)
 
 After initial scrape, a formatting pass was run across all 3,975+ files to fix:
 
-1. **Mojibake** — UTF-8 multibyte sequences mis-decoded as Latin-1/Windows-1252, re-encoded to correct Unicode
+1. **Mojibake** — UTF-8 multibyte sequences mis-decoded as Latin-1/Windows-1252
 2. **Bad dates** — malformed or missing dates recovered from `source_url` path or body date lines
 3. **Untitled posts** — Blogspot posts with no frontmatter title had the real title extracted from the first body line
 4. **Chrome footers** — comment counts, trackback sections, and copyright boilerplate stripped
 5. **Tag deduplication** — tags normalised for case and exact duplicates removed
 
-Run dry: `python3 scripts/fix_formatting.py --dry-run`
-Run live: `python3 scripts/fix_formatting.py`
-Run one platform: `python3 scripts/fix_formatting.py --platform msdn`
+```bash
+python3 scripts/fix_formatting.py --dry-run     # preview changes
+python3 scripts/fix_formatting.py               # run live
+python3 scripts/fix_formatting.py --platform msdn  # one platform only
+```
 
 ### Deployment
 
@@ -78,17 +118,34 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 ---
 
-## Browse by Era
+## TODO
 
-Posts are also tagged by career era:
+### Navigation
+- [ ] **Automated breadcrumbs** — Add Quartz Breadcrumbs plugin (`github:quartz-community/breadcrumbs`) for sitewide automatic breadcrumb + back navigation on every page. Requires `npx quartz plugin add` + CI pipeline update.
+- [ ] **Site-wide nav bar** — Persistent top navigation linking Home / Browse by Platform / Browse by Era
 
-| Era | Years | Context |
-|-----|-------|---------|
-| Aspect Computing | 1984–1991 | Pre-internet. Mainframes, minis, PCs. |
-| Microsoft | 1991–2014 | 23 years. .NET, TechEd, evangelism, Redmond. |
-| Telstra | 2014–2018 | APIs, muru-D, startups, developer relations. |
-| Amazon Web Services | 2018–2024 | ANZ Solutions Architecture. |
-| Now | 2024– | SmallBizAI.au. Career break. London. |
+### Content
+- [ ] **Fix "Browse all posts" on era pages** — posts have correct `era` frontmatter but the Quartz tag/folder plugin isn't rendering them. Needs investigation into which plugin handles custom frontmatter fields.
+- [ ] **More wiki feedback from Frank** — content improvements to come (deferred from Dec 2026 session)
+- [ ] **Individual LinkedIn post pages** — currently only the overview and articles are in the wiki; individual LinkedIn posts (11,274) are documented by count only
+- [ ] **Blogger/Typepad era** — any additional early blog platforms to investigate
+
+### Infrastructure
+- [ ] **Search improvement** — Quartz full-text search works but could be tuned for era/platform filtering
+- [ ] **Graph view** — explore whether the Quartz graph view adds value for navigating 4,000+ posts
+
+---
+
+## Changelog
+
+| Date | What changed |
+|------|-------------|
+| Dec 2026 | Era pages enriched with full LinkedIn role breakdowns and archive links |
+| Dec 2026 | Twitter/X archive overview added: 60,689 tweets, year-by-year table, top hashtags/mentions |
+| Dec 2026 | LinkedIn overview added: 7,818 connections, 11,274 posts, 20-position career timeline |
+| Dec 2026 | Homepage updated with Twitter/X and LinkedIn sections |
+| Dec 2026 | Era pages created for all 5 career eras (Aspect, Microsoft, Telstra, AWS, Now) |
+| Dec 2026 | Initial build: 4,009 posts across MSDN, Radio UserLand, Blogspot, frankarr.com, LinkedIn |
 
 ---
 
