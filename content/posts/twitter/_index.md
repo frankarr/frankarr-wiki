@@ -11,13 +11,12 @@ His first tweet, posted December 16, 2006: *"watching telly."*
 
 ## The Archive
 
-Full export downloaded December 16, 2026. Stored at `D:\twitter-20261216` (DellBoi).
+Full export downloaded December 16, 2026. Stored locally.
 
 | Stat | Value |
 |------|-------|
 | Total tweets (all-time) | 60,689 |
 | Archive covers | Dec 2006 – Dec 2026 |
-| Parts | tweets.js (part0) + tweets-part1.js |
 | Peak year | 2016 — 7,371 tweets |
 | Most mentioned | @stkildafc (1,633 times) |
 | Top hashtag | #melble (1,442 uses) |
