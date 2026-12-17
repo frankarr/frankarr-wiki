@@ -1,3 +1,11 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+/* Hide day number from folder listing dates - show "MMM YYYY" only */
+.section .meta time {
+  display: inline-block;
+  overflow: hidden;
+  text-indent: -2.1ch;
+  padding-left: 2.1ch;
+}
