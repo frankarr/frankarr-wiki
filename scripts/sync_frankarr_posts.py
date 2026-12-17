@@ -71,7 +71,8 @@ def fetch_new_posts(after_date):
 
 def post_to_markdown(post):
     slug = post.get("slug", slugify(post["title"]["rendered"]))
-    title = post["title"]["rendered"]
+    import html as _html
+    title = _html.unescape(post["title"]["rendered"])
     date = post["date"][:10]  # YYYY-MM-DD
     source_url = post.get("link", f"https://frankarr.com/{slug}/")
     

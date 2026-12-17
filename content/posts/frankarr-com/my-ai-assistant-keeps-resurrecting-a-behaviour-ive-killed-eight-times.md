@@ -1,5 +1,5 @@
 ---
-title: "My AI Assistant Keeps Resurrecting a Behaviour I&#8217;ve Killed Eight Times."
+title: "My AI Assistant Keeps Resurrecting a Behaviour I’ve Killed Eight Times."
 platform: "frankarr-com"
 era: "now"
 date: "2026-12-09"

@@ -1,5 +1,5 @@
 ---
-title: "The word of the year is &rdquo;App&rdquo;! ?"
+title: "The word of the year is ”App”! ?"
 platform: "frankarr-com"
 era: "microsoft"
 source_url: "http://frankarr.com/2011/03/21/the-word-of-the-year-is-app/"

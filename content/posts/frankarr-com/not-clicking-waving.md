@@ -1,5 +1,5 @@
 ---
-title: "Not clicking, waving&hellip;."
+title: "Not clicking, waving…."
 platform: "frankarr-com"
 era: "microsoft"
 source_url: "http://frankarr.com/2011/08/16/not-clicking-waving/"

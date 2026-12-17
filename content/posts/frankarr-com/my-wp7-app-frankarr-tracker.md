@@ -1,5 +1,5 @@
 ---
-title: "My #WP7 App &ndash; FrankArr Tracker"
+title: "My #WP7 App – FrankArr Tracker"
 platform: "frankarr-com"
 era: "microsoft"
 source_url: "http://frankarr.com/2011/04/28/my-wp7-app-frankarr-tracker/"

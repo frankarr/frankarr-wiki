@@ -1,5 +1,5 @@
 ---
-title: "My second #WP7 App &ndash; Saints Footy"
+title: "My second #WP7 App – Saints Footy"
 platform: "frankarr-com"
 era: "microsoft"
 source_url: "http://frankarr.com/2011/05/05/my-second-wp7-app-saints-footy/"

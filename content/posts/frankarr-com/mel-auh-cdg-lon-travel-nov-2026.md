@@ -1,5 +1,5 @@
 ---
-title: "MEL✈️AUH✈️CDG🚘🚇🚘LON&nbsp;"
+title: "MEL✈️AUH✈️CDG🚘🚇🚘LON "
 platform: "frankarr-com"
 era: "now"
 date: "2026-11-27"

@@ -1,5 +1,5 @@
 ---
-title: "My own Lilguy &#8211; My Starboy Experience: Battery Life, Charging Issues &amp; What I Learned"
+title: "My own Lilguy – My Starboy Experience: Battery Life, Charging Issues & What I Learned"
 platform: "frankarr-com"
 era: "now"
 date: "2026-11-19"
