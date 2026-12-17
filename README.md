@@ -125,6 +125,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 - [ ] **Site-wide nav bar** — Persistent top navigation linking Home / Browse by Platform / Browse by Era
 
 ### Content
+- [x] **frankarr.com sync** — GitHub Action `.github/workflows/sync-frankarr-posts.yaml`, runs Mon 6am UTC
 - [ ] **Fix "Browse all posts" on era pages** — posts have correct `era` frontmatter but the Quartz tag/folder plugin isn't rendering them. Needs investigation into which plugin handles custom frontmatter fields.
 - [ ] **More wiki feedback from Frank** — content improvements to come (deferred from Dec 2026 session)
 - [ ] **Individual LinkedIn post pages** — currently only the overview and articles are in the wiki; individual LinkedIn posts (11,274) are documented by count only
@@ -140,6 +141,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
+| Dec 2026 | frankarr.com auto-sync: GitHub Action runs weekly (Mon 6am UTC), syncs new posts via WP REST API |
 | Dec 2026 | Era pages enriched with full LinkedIn role breakdowns and archive links |
 | Dec 2026 | Twitter/X archive overview added: 60,689 tweets, year-by-year table, top hashtags/mentions |
 | Dec 2026 | LinkedIn overview added: 7,818 connections, 11,274 posts, 20-position career timeline |
