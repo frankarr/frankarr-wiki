@@ -1,7 +1,7 @@
 ---
 title: "Now (2024–)"
 era: "now"
-date: "2024-05-01"
+date: "2024-06-01"
 weight: 5
 ---
 
