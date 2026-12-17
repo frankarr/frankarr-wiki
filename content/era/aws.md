@@ -1,6 +1,8 @@
 ---
 title: "Amazon Web Services (2018–2024)"
 era: "aws"
+date: "2018-01-01"
+weight: 4
 ---
 
 # Amazon Web Services (2018–2024)

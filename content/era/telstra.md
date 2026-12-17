@@ -1,6 +1,8 @@
 ---
 title: "Telstra (2014–2018)"
 era: "telstra"
+date: "2014-01-01"
+weight: 3
 ---
 
 # Telstra (2014–2018)

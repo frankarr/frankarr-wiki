@@ -84,9 +84,7 @@ plugins:
   - source: "github:quartz-community/cname"
     enabled: true
     order: 150
-  - source: "github:quartz-community/breadcrumbs"
-    enabled: true
-    order: 160
+
 
 layout:
   beforeBody:

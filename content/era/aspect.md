@@ -1,6 +1,8 @@
 ---
 title: "Aspect Computing (1984–1991)"
 era: "aspect"
+date: "1984-12-01"
+weight: 1
 ---
 
 # Aspect Computing (1984–1991)

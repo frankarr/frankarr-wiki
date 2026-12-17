@@ -1,6 +1,8 @@
 ---
 title: "Microsoft (1991–2014)"
 era: "microsoft"
+date: "1991-05-01"
+weight: 2
 ---
 
 # Microsoft (1991–2014)
