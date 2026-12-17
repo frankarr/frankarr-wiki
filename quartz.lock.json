@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "breadcrumbs": {
+      "source": "github:quartz-community/breadcrumbs",
+      "resolved": "https://github.com/quartz-community/breadcrumbs.git",
+      "commit": "8ac084cf1a0449b2a85e892c87477dc2bdc87220",
+      "installedAt": "2026-12-17T12:25:41.838Z"
+    }
+  }
+}
