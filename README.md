@@ -121,7 +121,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 ## TODO
 
 ### Navigation
-- [ ] **Automated breadcrumbs** — Add Quartz Breadcrumbs plugin (`github:quartz-community/breadcrumbs`) for sitewide automatic breadcrumb + back navigation on every page. Requires `npx quartz plugin add` + CI pipeline update.
+- [x] **Automated breadcrumbs** — `github:quartz-community/breadcrumbs` installed; sitewide breadcrumbs live on every page via `layout: position: beforeBody` in plugins config.
 - [ ] **Site-wide nav bar** — Persistent top navigation linking Home / Browse by Platform / Browse by Era
 
 ### Content
@@ -141,6 +141,9 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
+| Dec 17 2026 | Breadcrumbs live sitewide: `Home › section › page` on every page (Quartz breadcrumbs plugin) |
+| Dec 17 2026 | Dates hidden from folder listing pages (posts/, era/ nav) — cleaner navigation view |
+| Dec 17 2026 | HTML entities fixed in frankarr.com post titles (`&#8217;` etc) — sync script + 7 existing files patched |
 | Dec 2026 | frankarr.com auto-sync: GitHub Action runs weekly (Mon 6am UTC), syncs new posts via WP REST API |
 | Dec 2026 | Era pages enriched with full LinkedIn role breakdowns and archive links |
 | Dec 2026 | Twitter/X archive overview added: 60,689 tweets, year-by-year table, top hashtags/mentions |
