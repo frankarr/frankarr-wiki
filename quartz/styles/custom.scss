@@ -9,3 +9,8 @@
   text-indent: -2.1ch;
   padding-left: 2.1ch;
 }
+
+/* Hide dates on folder listing pages (posts/, era/ navigation) */
+.page-listing .section .meta time {
+  display: none;
+}
