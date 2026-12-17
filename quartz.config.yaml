@@ -87,20 +87,6 @@ plugins:
   - source: github:quartz-community/cname
     enabled: true
     order: 150
-  - source: github:quartz-community/breadcrumbs
-    enabled: true
-    order: 160
-  - source: github:quartz-community/breadcrumbs
-    enabled: true
-    options:
-      spacerSymbol: ❯
-      rootName: Home
-      resolveFrontmatterTitle: true
-      showCurrentPage: true
-    order: 50
-    layout:
-      position: beforeBody
-      priority: 5
 layout:
   beforeBody:
     - source: github:quartz-community/breadcrumbs
