@@ -23,7 +23,7 @@ Each platform was scraped, cleaned, and converted to Markdown with consistent fr
 | Platform | Posts | Span | Where found |
 |----------|------:|------|-------------|
 | [MSDN Blog](https://learn.microsoft.com/en-us/archive/blogs/frankarr/) | 1,709 | 2003–2013 | Microsoft Learn archive |
-| [Radio UserLand](http://radio-weblogs.com/0124955/) | 1,421 | 2003–2008 | radio-weblogs.com — original host, still live |
+| [Radio UserLand](http://radio-weblogs.com/0124955/) | 1,421 | May 2003–2008 | radio-weblogs.com — original host, still live |
 | [Blogspot](https://frankarr.blogspot.com) | 117 | 2003–2008 | frankarr.blogspot.com |
 | [frankarr.com](https://frankarr.com) | 744 | 2011–2026 | WordPress export |
 | [LinkedIn Articles](https://www.linkedin.com/in/frankarr/) | 18 | 2017–2022 | LinkedIn Pulse |
@@ -143,6 +143,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
+| Dec 18 2026 | Verified first posts: Blogspot 29 Jun 2003, Radio UserLand 23 May 2003 (oldest), MSDN 3 Dec 2003. OriginalPost component added — all posts link back to source. |
 | Dec 17 2026 | Breadcrumbs live sitewide: `Home › section › page` on every page (Quartz breadcrumbs plugin) |
 | Dec 17 2026 | Dates hidden from folder listing pages (posts/, era/ nav) — cleaner navigation view |
 | Dec 17 2026 | HTML entities fixed in frankarr.com post titles (`&#8217;` etc) — sync script + 7 existing files patched |
