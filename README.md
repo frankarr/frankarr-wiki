@@ -28,6 +28,17 @@ Each platform was scraped, cleaned, and converted to Markdown with consistent fr
 | [frankarr.com](https://frankarr.com) | 744 | 2011–2026 | WordPress export |
 | [LinkedIn Articles](https://www.linkedin.com/in/frankarr/) | 18 | 2017–2022 | LinkedIn Pulse |
 
+## First Posts
+
+The oldest verified post on each platform:
+
+| Platform | Date | Title | Wiki | Original |
+|----------|------|-------|------|----------|
+| Radio UserLand | 23 May 2003 | *(untitled)* | [wiki.frankarr.com/posts/radio-userland/untitled-2003-05-23-a1](https://wiki.frankarr.com/posts/radio-userland/untitled-2003-05-23-a1) | [radio-weblogs.com](https://radio-weblogs.com/0124955/2003/05/23.html#a1) |
+| Blogspot | 29 Jun 2003 | Dee-molition answers critics | [wiki.frankarr.com/posts/blogspot/dee-molition-answers-critics](https://wiki.frankarr.com/posts/blogspot/dee-molition-answers-critics) | [frankarr.blogspot.com](https://frankarr.blogspot.com/2003/06/dee-molition-answers-critics.html) |
+| MSDN Blog | 3 Dec 2003 | first post | [wiki.frankarr.com/posts/msdn/first-post](https://wiki.frankarr.com/posts/msdn/first-post) | [learn.microsoft.com](https://learn.microsoft.com/en-us/archive/blogs/frankarr/first-post) |
+
+
 Posts are organised under `content/posts/<platform>/` with one `.md` file per post.
 
 Each post with a recorded article permalink shows an **Original post** link below the article. Links to a copy on another platform are labelled **Source copy**, and links to an excerpt in a larger article are labelled **Source excerpt**. The layout reads `source_url` from post frontmatter, so new imports get the same link without adding anything to the body. If there is no article-level source, the layout omits the link. The corrections to existing import URLs are recorded in `archive/source-permalink-corrections.tsv`.
@@ -143,7 +154,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
-| Dec 18 2026 | Verified first posts: Blogspot 29 Jun 2003, Radio UserLand 23 May 2003 (oldest), MSDN 3 Dec 2003. OriginalPost component added — all posts link back to source. |
+| Dec 18 2026 | First Posts section added to README with wiki + original source links; Radio UserLand confirmed oldest (23 May 2003) | Blogspot 29 Jun 2003, Radio UserLand 23 May 2003 (oldest), MSDN 3 Dec 2003. OriginalPost component added — all posts link back to source. |
 | Dec 17 2026 | Breadcrumbs live sitewide: `Home › section › page` on every page (Quartz breadcrumbs plugin) |
 | Dec 17 2026 | Dates hidden from folder listing pages (posts/, era/ nav) — cleaner navigation view |
 | Dec 17 2026 | HTML entities fixed in frankarr.com post titles (`&#8217;` etc) — sync script + 7 existing files patched |
