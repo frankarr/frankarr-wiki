@@ -1,5 +1,6 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
+import { getPostSource, OriginalPost, withoutLegacySourceLink } from "../OriginalPost"
 
 const Header = HeaderConstructor()
 
@@ -21,6 +22,10 @@ export const DefaultFrame: PageFrame = {
     right,
     footer,
   }: PageFrameProps) {
+    const source = getPostSource(componentData.fileData)
+    const contentData = source
+      ? { ...componentData, tree: withoutLegacySourceLink(componentData.tree, source) }
+      : componentData
     return (
       <>
         <div class="left sidebar">
@@ -41,7 +46,8 @@ export const DefaultFrame: PageFrame = {
               ))}
             </div>
           </div>
-          <Content {...componentData} />
+          <Content {...contentData} />
+          {source && <OriginalPost source={source} />}
           <hr />
           <div class="page-footer">
             {afterBody.map((BodyComponent) => (

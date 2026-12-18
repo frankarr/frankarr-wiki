@@ -2,7 +2,7 @@
 title: "The Chasers War on Everything  now available everywhere"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2006/07/29.html#a1251"
+source_url: "https://radio-weblogs.com/0124955/2006/07/29.html#a1253"
 date: "2006-07-29"
 tags:
   - "My Interests"

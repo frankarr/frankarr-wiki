@@ -2,7 +2,7 @@
 title: "Lions defeat Saints in Opening Round"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2005/03/24.html#a832"
+source_url: "https://radio-weblogs.com/0124955/2005/03/24.html#a833"
 date: "2005-03-24"
 tags:
   - "My Hobbies"

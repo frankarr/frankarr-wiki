@@ -2,7 +2,7 @@
 title: "FOX Footy Channel Program Listings 8th  14th August 2006 NSW only"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2006/08/07.html#a1278"
+source_url: "https://radio-weblogs.com/0124955/2006/08/07.html#a1279"
 date: "2006-08-07"
 tags:
   - "My Hobbies"

@@ -2,7 +2,7 @@
 title: "AFL 2005 Ladder on  completion of Round 1"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2005/03/28.html#a839"
+source_url: "https://radio-weblogs.com/0124955/2005/03/28.html#a840"
 date: "2005-03-28"
 tags:
   - "My Hobbies"

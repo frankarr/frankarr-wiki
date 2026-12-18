@@ -2,7 +2,7 @@
 title: "Untitled"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2006/10/23.html#a1429"
+source_url: "https://radio-weblogs.com/0124955/2006/10/23.html#a1431"
 date: "2006-10-23"
 ---
 

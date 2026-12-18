@@ -2,7 +2,7 @@
 title: "FOX Footy Channel Program Listings 20th  26th June 2006 NSW only"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2006/06/20.html#a1173"
+source_url: "https://radio-weblogs.com/0124955/2006/06/20.html#a1174"
 date: "2006-06-20"
 tags:
   - "My Hobbies"

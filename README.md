@@ -30,6 +30,8 @@ Each platform was scraped, cleaned, and converted to Markdown with consistent fr
 
 Posts are organised under `content/posts/<platform>/` with one `.md` file per post.
 
+Each post with a recorded article permalink shows an **Original post** link below the article. Links to a copy on another platform are labelled **Source copy**, and links to an excerpt in a larger article are labelled **Source excerpt**. The layout reads `source_url` from post frontmatter, so new imports get the same link without adding anything to the body. If there is no article-level source, the layout omits the link. The corrections to existing import URLs are recorded in `archive/source-permalink-corrections.tsv`.
+
 ---
 
 ## Social Archives
