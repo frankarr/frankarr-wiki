@@ -2,12 +2,14 @@
 title: "Happy Birthday to the Scobleizer"
 platform: "radio-userland"
 era: "microsoft"
-source_url: "http://radio-weblogs.com/0124955/2005/01/18.html#a772"
+source_url: "http://radio-weblogs.com/0124955/2005/01/18.html#a773"
 date: "2005-01-18"
 tags:
   - "Geek"
   - "Geek"
   - "My Friends"
+aliases:
+  - "posts/radio-userland/happy-birthday-to-the-scobleizer-2"
 ---
 
 Tuesday, 18 January 2005 Happy Birthday to the Scobleizer Hey Robert - Happy 40th Hope you have a great and cheesy 40th party To get you in the mood - here's a special song for you - Cheese Roll Call from The Animanics CHEESE ROLL CALL (Episode P4) Lyrics by Paul Rugg. Sung to Semper Fidelis by John Philip Sousa. Pinky: A world of cheeses Deliciously made for you and me Flavors like Provolone and Brie Each with its own ethnicity. So many cheeses Are available all around the world for you to eat Especially good with crackers and meat A nice yummy treat.
