@@ -27,6 +27,6 @@ weight: 2
 Most of Frank's public writing from the Microsoft era lives on the MSDN blog (2003–2013) and Radio UserLand (2003–2008).
 
 - [[posts/msdn/index|MSDN Blog]] — 1,709 posts (Dec 2003 → Sep 2013)
-- [[posts/radio-userland/index|Radio UserLand]] — 1,421 posts (May 2003 → Jan 2008)
+- [[posts/radio-userland/index|Radio UserLand]] — 1,436 posts (May 2003 → Jan 2008)
 - [[posts/blogspot/index|Blogspot]] — 117 posts (Jun 2003 → Nov 2008)
 - [[posts/linkedin/index|LinkedIn Articles]] — long-form articles including the Microsoft era
