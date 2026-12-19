@@ -154,7 +154,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
-| Dec 19 2026 | Sitewide nav bar live on every page (Home · Platforms · Eras · Twitter / X · LinkedIn) |
+| Dec 19 2026 | Sitewide nav bar live: `frankarr wiki · Platforms · Eras` — horizontal on mobile, build timestamp footer added |
 | Dec 18 2026 | First Posts section added to README with wiki + original source links; Radio UserLand confirmed oldest (23 May 2003) | Blogspot 29 Jun 2003, Radio UserLand 23 May 2003 (oldest), MSDN 3 Dec 2003. OriginalPost component added — all posts link back to source. |
 | Dec 17 2026 | Breadcrumbs live sitewide: `Home › section › page` on every page (Quartz breadcrumbs plugin) |
 | Dec 17 2026 | Dates hidden from folder listing pages (posts/, era/ nav) — cleaner navigation view |
