@@ -2,7 +2,7 @@
 
 **Frank Arrigo — Digital Archive Wiki (2003–2026)**
 
-A public archive of everything Frank Arrigo wrote across the web over 40+ years in Australian technology. 4,000+ posts. One place. 
+A public archive of everything Frank Arrigo wrote across the web over 40+ years in Australian technology. 4,000+ posts. One place. soon to be searchable
 
 Work in Progress 🚧👷🏗️💻
 
