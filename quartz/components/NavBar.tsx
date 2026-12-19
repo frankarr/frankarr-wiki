@@ -3,7 +3,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 const NavBar: QuartzComponent = (_props: QuartzComponentProps) => {
   return (
     <nav class="frankarr-nav">
-      <a href="/" class="nav-home">Frank Arrigo Wiki</a>
+      <a href="/" class="nav-home">frankarr wiki</a>
       <ul class="nav-links">
         <li><a href="/posts">Platforms</a></li>
         <li><a href="/era">Eras</a></li>
@@ -18,20 +18,22 @@ NavBar.css = `
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  padding: 0.6rem 0;
+  padding: 0.5rem 0;
   border-bottom: 1px solid var(--lightgray);
   margin-bottom: 0.5rem;
   flex-wrap: nowrap;
-  gap: 1rem;
+  gap: 0.75rem;
+  min-width: 0;
 }
 
 .frankarr-nav .nav-home {
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--dark);
   text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
+  min-width: 0;
 }
 
 .frankarr-nav .nav-home:hover {
@@ -44,8 +46,9 @@ NavBar.css = `
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 1.5rem;
+  gap: 1.2rem;
   flex-wrap: nowrap;
+  flex-shrink: 0;
 }
 
 .frankarr-nav .nav-links li {
@@ -54,7 +57,7 @@ NavBar.css = `
 }
 
 .frankarr-nav .nav-links a {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--darkgray);
   text-decoration: none;
   white-space: nowrap;
