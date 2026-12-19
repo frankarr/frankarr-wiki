@@ -87,6 +87,12 @@ plugins:
   - source: github:quartz-community/cname
     enabled: true
     order: 150
+  - source: local:NavBar
+    enabled: true
+    order: 155
+    layout:
+      position: header
+      priority: 10
   - source: github:quartz-community/breadcrumbs
     enabled: true
     order: 160
