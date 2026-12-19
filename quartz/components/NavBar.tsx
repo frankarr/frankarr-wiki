@@ -18,18 +18,13 @@ NavBar.css = `
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  padding: 0.5rem 1rem;
+  padding: 0.6rem 1.5rem;
   border-bottom: 1px solid var(--lightgray);
-  margin-bottom: 0;
+  margin: 0;
   flex-wrap: nowrap;
   gap: 1rem;
-  width: 100vw;
+  width: 100%;
   box-sizing: border-box;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
   background: var(--light);
 }
 
