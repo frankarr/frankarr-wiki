@@ -4,10 +4,11 @@ const NavBar: QuartzComponent = (_props: QuartzComponentProps) => {
   return (
     <nav class="frankarr-nav">
       <a href="/" class="nav-home">frankarr wiki</a>
-      <ul class="nav-links">
-        <li><a href="/posts">Platforms</a></li>
-        <li><a href="/era">Eras</a></li>
-      </ul>
+      <div class="nav-links-wrapper">
+        <a href="/posts" class="nav-link">Platforms</a>
+        <span class="nav-sep">·</span>
+        <a href="/era" class="nav-link">Eras</a>
+      </div>
     </nav>
   )
 }
@@ -15,16 +16,12 @@ const NavBar: QuartzComponent = (_props: QuartzComponentProps) => {
 NavBar.css = `
 .frankarr-nav {
   display: flex;
-  flex-direction: row;
+  flex-direction: row !important;
   align-items: center;
   justify-content: space-between;
-  padding: 0.6rem 1.5rem;
+  padding: 0.6rem 1rem;
   border-bottom: 1px solid var(--lightgray);
   margin: 0;
-  flex-wrap: nowrap;
-  gap: 1rem;
-  width: 100%;
-  box-sizing: border-box;
   background: var(--light);
 }
 
@@ -34,39 +31,36 @@ NavBar.css = `
   color: var(--dark);
   text-decoration: none;
   white-space: nowrap;
-  flex-shrink: 0;
 }
 
 .frankarr-nav .nav-home:hover {
   color: var(--secondary);
 }
 
-.frankarr-nav .nav-links {
+.frankarr-nav .nav-links-wrapper {
   display: flex;
-  flex-direction: row;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  gap: 1.2rem;
-  flex-wrap: nowrap;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem;
   flex-shrink: 0;
 }
 
-.frankarr-nav .nav-links li {
-  margin: 0;
-  padding: 0;
-}
-
-.frankarr-nav .nav-links a {
+.frankarr-nav .nav-link {
   font-size: 0.85rem;
   color: var(--darkgray);
   text-decoration: none;
   white-space: nowrap;
+  font-weight: normal;
 }
 
-.frankarr-nav .nav-links a:hover {
+.frankarr-nav .nav-link:hover {
   color: var(--secondary);
   text-decoration: underline;
+}
+
+.frankarr-nav .nav-sep {
+  color: var(--gray);
+  font-size: 0.85rem;
 }
 `
 
