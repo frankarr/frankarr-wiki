@@ -14,3 +14,44 @@
 .page-listing .section .meta time {
   display: none;
 }
+
+/* ============================================================
+   frankarr-nav — sitewide top navigation bar
+   Injected directly into <body> before #quartz-root.
+   Must override any body/page width constraints on mobile.
+   ============================================================ */
+body > nav.frankarr-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0.6rem 1rem !important;
+  border-bottom: 1px solid var(--lightgray) !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  background: var(--light) !important;
+}
+
+body > nav.frankarr-nav .nav-home {
+  font-weight: 700 !important;
+  font-size: 0.95rem !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+body > nav.frankarr-nav .nav-links-wrapper {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  flex-shrink: 0 !important;
+}
+
+body > nav.frankarr-nav .nav-link {
+  white-space: nowrap !important;
+  font-weight: normal !important;
+}
