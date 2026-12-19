@@ -1,6 +1,9 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
 import { getPostSource, OriginalPost, withoutLegacySourceLink } from "../OriginalPost"
+import NavBarConstructor from "../NavBar"
+
+const NavBar = NavBarConstructor()
 
 const Header = HeaderConstructor()
 
@@ -28,6 +31,7 @@ export const DefaultFrame: PageFrame = {
       : componentData
     return (
       <>
+        <NavBar {...componentData} />
         <div class="left sidebar">
           {left.map((BodyComponent) => (
             <BodyComponent {...componentData} />

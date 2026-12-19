@@ -1,5 +1,8 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
+import NavBarConstructor from "../NavBar"
+
+const NavBar = NavBarConstructor()
 
 const Header = HeaderConstructor()
 
@@ -23,6 +26,7 @@ export const FullWidthFrame: PageFrame = {
   }: PageFrameProps) {
     return (
       <>
+        <NavBar {...componentData} />
         <div class="center full-width">
           <div class="page-header">
             <Header {...componentData}>
