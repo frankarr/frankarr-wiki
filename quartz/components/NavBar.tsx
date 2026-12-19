@@ -18,12 +18,19 @@ NavBar.css = `
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  padding: 0.5rem 0;
+  padding: 0.5rem 1rem;
   border-bottom: 1px solid var(--lightgray);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0;
   flex-wrap: nowrap;
-  gap: 0.75rem;
-  min-width: 0;
+  gap: 1rem;
+  width: 100vw;
+  box-sizing: border-box;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: var(--light);
 }
 
 .frankarr-nav .nav-home {
@@ -33,7 +40,6 @@ NavBar.css = `
   text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
-  min-width: 0;
 }
 
 .frankarr-nav .nav-home:hover {

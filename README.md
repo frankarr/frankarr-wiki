@@ -135,7 +135,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 ### Navigation
 - [x] **Automated breadcrumbs** — `github:quartz-community/breadcrumbs` installed; sitewide breadcrumbs live on every page via `layout: position: beforeBody` in plugins config.
-- [ ] **Site-wide nav bar** — Persistent top navigation linking Home / Browse by Platform / Browse by Era
+- [x] **Site-wide nav bar** — Home · Platforms · Eras · Twitter / X · LinkedIn, injected via DefaultFrame + FullWidthFrame (Dec 19 2026)
 
 ### Content
 - [x] **frankarr.com sync** — GitHub Action `.github/workflows/sync-frankarr-posts.yaml`, runs Mon 6am UTC
@@ -154,6 +154,7 @@ Push to `main` → GitHub Actions builds Quartz → deploys to Cloudflare Pages 
 
 | Date | What changed |
 |------|-------------|
+| Dec 19 2026 | Sitewide nav bar live on every page (Home · Platforms · Eras · Twitter / X · LinkedIn) |
 | Dec 18 2026 | First Posts section added to README with wiki + original source links; Radio UserLand confirmed oldest (23 May 2003) | Blogspot 29 Jun 2003, Radio UserLand 23 May 2003 (oldest), MSDN 3 Dec 2003. OriginalPost component added — all posts link back to source. |
 | Dec 17 2026 | Breadcrumbs live sitewide: `Home › section › page` on every page (Quartz breadcrumbs plugin) |
 | Dec 17 2026 | Dates hidden from folder listing pages (posts/, era/ nav) — cleaner navigation view |
